@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Flow-based intrusion detection on an ESP32"
+type: software
+authors:
+  - family-names: "Baiz"
+    given-names: "Mohamed Hossam"
+license: MIT
+repository-code: "https://github.com/MRX-Baiz/esp32-flow-ids"

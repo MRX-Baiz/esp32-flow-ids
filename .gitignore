@@ -5,3 +5,6 @@ secrets.h
 data/
 __pycache__/
 .ipynb_checkpoints/
+audit_output/
+nmap_*.log
+slowhttptest_*.log

@@ -1,9 +1,10 @@
+# Versions are pinned only where the original Colab runs recorded them (Python 3.13.18).
 numpy
-pandas
+pandas==2.2.3
 scikit-learn
 xgboost
 lightgbm
 joblib
-matplotlib
+matplotlib==3.10.0
 pyarrow
 dpkt
