@@ -1,0 +1,7 @@
+secrets.h
+.DS_Store
+*.zip
+*.parquet
+data/
+__pycache__/
+.ipynb_checkpoints/
