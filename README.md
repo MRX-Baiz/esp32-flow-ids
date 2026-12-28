@@ -46,3 +46,8 @@ For `live_pilot` and `own_capture`, copy `secrets.h.example` to `secrets.h` and 
 
 `firmware/live_pilot/live_attacks.py` sends floods and scans. Use it only against a device you own, on an
 isolated network. It needs `nmap` and `slowhttptest`.
+
+## Licence
+
+The code is under the MIT licence (see `LICENSE`). The licence does not cover Farm-Flow data or files
+derived from it, such as `firmware/ttgo_parity/parity_data.h`: those keep the dataset's CC BY 4.0 licence.
